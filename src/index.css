@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --color-sia-blue: #00338D;
+  --color-netflix-red: #E50914;
+  --color-amazon-orange: #FF9900;
+  --color-status-revised: #10B981;
+  --color-border-subtle: #334155;
+  --color-background: #131315;
+  --color-on-background: #e4e2e4;
+  --color-surface-container: #1f1f21;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glass header effect */
+.glass-header {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Custom transitions */
+.transition-all-custom {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+

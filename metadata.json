@@ -1,0 +1,6 @@
+{
+  "name": "Usability Testing Prototypes",
+  "description": "An interactive usability study comparing original interface replicas with revised versions of SMU Academy, NTUC Online, and FWD Insurance, informed by classmate feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
